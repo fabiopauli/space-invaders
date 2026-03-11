@@ -1,0 +1,2 @@
+# Space Invaders Epic Edition
+pygame>=2.5.0

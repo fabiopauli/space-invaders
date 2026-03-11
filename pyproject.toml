@@ -1,0 +1,23 @@
+[project]
+name = "space-invaders-epic"
+version = "1.0.0"
+description = "Epic Space Invaders game built by Grok Engineer"
+requires-python = ">=3.8"
+dependencies = [
+    "pygame>=2.5.0",
+]
+authors = [
+    {name = "Grok Engineer"},
+]
+readme = "README.md"
+license = {text = "MIT"}
+
+[project.scripts]
+space-invaders = "space_invaders.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["space_invaders*"]
+
+[tool.ruff]
+line-length = 88
